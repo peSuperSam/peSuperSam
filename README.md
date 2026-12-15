@@ -29,7 +29,7 @@
 ### 📫 Contact
 <p align="center">
   <a href="mailto:contatomateusant@gmail.com">
-    <img src="https://img.shields.io/badge/Email-contatomateusant@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
+    <img src="https://img.shields.io/badge/Email-O.O-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
   </a>
 </p>
 
